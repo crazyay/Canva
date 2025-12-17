@@ -14,7 +14,7 @@ app.use(
     origin: [
       "https://canva-bx30uwumw-ankur-yadavs-projects-b4aebedf.vercel.app",
       "https://canva-pi-ecru.vercel.app",
-      ,"http://localhost:3000"
+       "http://localhost:3000"
     ],
     credentials: true, // if you use cookies / auth headers
   })
