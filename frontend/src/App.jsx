@@ -3,7 +3,8 @@ import axios from 'axios';
 import './App.css';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
-
+ console.log(import.meta.env.VITE_API_URL);
+ 
 function App() {
   const canvasRef = useRef(null);
   const [sessionId, setSessionId] = useState(null);
