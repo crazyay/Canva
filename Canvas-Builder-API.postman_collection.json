@@ -1,0 +1,161 @@
+{
+  "info": {
+    "name": "Canvas Builder API",
+    "description": "API endpoints for Canvas Builder with PDF Export",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "health"]
+        }
+      }
+    },
+    {
+      "name": "Initialize Canvas",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"width\": 800,\n  \"height\": 600\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/initialize",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "initialize"]
+        }
+      }
+    },
+    {
+      "name": "Add Rectangle",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID\",\n  \"x\": 50,\n  \"y\": 50,\n  \"width\": 200,\n  \"height\": 100,\n  \"fillColor\": \"#3498db\",\n  \"strokeColor\": \"#2c3e50\",\n  \"strokeWidth\": 2\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/add-rectangle",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "add-rectangle"]
+        }
+      }
+    },
+    {
+      "name": "Add Circle",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID\",\n  \"x\": 400,\n  \"y\": 300,\n  \"radius\": 80,\n  \"fillColor\": \"#e74c3c\",\n  \"strokeColor\": \"#c0392b\",\n  \"strokeWidth\": 2\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/add-circle",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "add-circle"]
+        }
+      }
+    },
+    {
+      "name": "Add Text",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID\",\n  \"text\": \"Hello Canvas!\",\n  \"x\": 300,\n  \"y\": 500,\n  \"fontSize\": 32,\n  \"fontFamily\": \"Arial\",\n  \"color\": \"#2c3e50\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/add-text",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "add-text"]
+        }
+      }
+    },
+    {
+      "name": "Get Preview",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/preview",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "preview"]
+        }
+      }
+    },
+    {
+      "name": "Export PDF",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"YOUR_SESSION_ID\",\n  \"optimize\": true\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/canvas/export-pdf",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "canvas", "export-pdf"]
+        }
+      }
+    }
+  ]
+}
